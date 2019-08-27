@@ -1,1 +1,5 @@
-Welcome to the Portafolio_Datos_1 wiki!
+# Desarrollo de la clase:
+
+1. Presentacion.
+2. Lectura y explicacion del programa de curso. (TECDigital)
+
