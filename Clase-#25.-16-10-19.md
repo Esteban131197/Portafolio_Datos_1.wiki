@@ -1,3 +1,5 @@
+Quiz 7, actividad 3
+__________________________________________________________________________________________
 # Arboles tipo HEAP
 
 Heap es un espacio de memoria.
