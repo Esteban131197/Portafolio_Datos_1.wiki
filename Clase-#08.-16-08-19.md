@@ -26,6 +26,7 @@ de dos clases llego a una solucion.
 
 **-Patrones de comportamiento:** comunicacion entre objetos.
 
-
+________________________________________________________________________________________--
+Actividad de patrones de diseño
 
 
