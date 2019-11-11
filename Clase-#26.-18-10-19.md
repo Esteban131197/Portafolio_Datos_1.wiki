@@ -21,4 +21,6 @@ Infoirmacion solo en las hojas, aparte estes tienes una referencia
 
 # Arbol B*
 
-Posee restircciones 
+________________________________________________________________________________________
+
+Actividad de en grupos exponer la eliminacion en diferentes tipos de arboles
