@@ -1,4 +1,4 @@
-quiz#5 
+quiz#5 y actividad para ejemplicar los diferentes ordenamientos
 ----------------------
 
 Bubble Sort: Es igual al Selection Sort solo que va comparando un por uno hasta que lleva al final el mayor y ya queda ordenada esa parte puede ser un poco más eficiente en algunos casos. O(n^2)
